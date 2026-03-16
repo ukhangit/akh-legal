@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akh — Legal</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #050A14; color: #EAECEF; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; line-height: 1.7; }
+  .container { max-width: 720px; margin: 0 auto; padding: 40px 24px 80px; }
+  .brand { text-align: center; margin-bottom: 48px; }
+  .brand h1 { font-size: 32px; font-weight: 200; color: #00E7FF; letter-spacing: 16px; }
+  .brand p { color: #6B7280; font-size: 14px; margin-top: 8px; }
+  .nav { display: flex; gap: 16px; justify-content: center; margin-bottom: 48px; }
+  .nav a { color: #00E7FF; text-decoration: none; padding: 8px 20px; border: 1px solid rgba(0,231,255,0.2); border-radius: 8px; font-size: 14px; transition: all 0.2s; }
+  .nav a:hover, .nav a.active { background: rgba(0,231,255,0.1); border-color: #00E7FF; }
+  .section { display: none; }
+  .section.active { display: block; }
+  h2 { font-size: 24px; font-weight: 600; color: #EAECEF; margin: 32px 0 12px; }
+  h3 { font-size: 18px; font-weight: 600; color: #A1A1AA; margin: 24px 0 8px; }
+  p { margin-bottom: 12px; color: #A1A1AA; }
+  ul { margin: 8px 0 16px 20px; }
+  li { margin-bottom: 6px; color: #A1A1AA; }
+  strong { color: #EAECEF; }
+  a { color: #00E7FF; }
+  .updated { font-size: 13px; color: #6B7280; margin-bottom: 24px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="brand">
+    <h1>A K H</h1>
+    <p>Islamic Knowledge Companion</p>
+  </div>
+
+  <div class="nav">
+    <a href="#privacy" class="active" onclick="show('privacy')">Privacy Policy</a>
+    <a href="#terms" onclick="show('terms')">Terms of Service</a>
+  </div>
+
+  <div id="privacy" class="section active">
+    <h2>Privacy Policy</h2>
+    <p class="updated">Last updated: March 14, 2026</p>
+
+    <h3>Data Collection</h3>
+    <p>The Akh app does <strong>not</strong> collect, store, or transmit any personal data to our servers. We do not operate any backend servers.</p>
+
+    <h3>What Data Stays on Your Device</h3>
+    <p>All user data is stored locally on your device:</p>
+    <ul>
+      <li><strong>Chat conversations</strong> — stored in local file system (native) or localStorage (web)</li>
+      <li><strong>Bookmarks and progress</strong> — stored in local file system</li>
+      <li><strong>Settings and preferences</strong> — stored in encrypted SecureStore (native) or sessionStorage (web)</li>
+      <li><strong>API keys</strong> — stored in encrypted SecureStore (never sent to our servers)</li>
+    </ul>
+
+    <h3>Third-Party Services</h3>
+    <p>When you use certain features, your device communicates directly with third-party services:</p>
+
+    <p><strong>AI Providers (User-Configured)</strong></p>
+    <p>Google Gemini, Groq, OpenAI, Cloudflare Workers AI, or Hugging Face — Your questions are sent to the AI provider you configure. Each provider has its own privacy policy. Your API key is stored encrypted on your device and sent directly to the provider.</p>
+    <p><strong>PII Redaction:</strong> Before sending any message to an AI provider, the app automatically redacts email addresses, phone numbers, SSNs, and credit card numbers.</p>
+
+    <p><strong>Text-to-Speech (Optional)</strong></p>
+    <ul>
+      <li><strong>Device TTS</strong> — Uses your device's built-in speech engine. No data leaves your device.</li>
+      <li><strong>Microsoft Edge TTS</strong> — Text is sent to Microsoft's TTS service for voice synthesis.</li>
+      <li><strong>OpenAI TTS</strong> — Text is sent to OpenAI's TTS API using your configured API key.</li>
+    </ul>
+
+    <p><strong>Other Services</strong></p>
+    <ul>
+      <li><strong>MetalPriceAPI</strong> — The Zakat calculator fetches current gold/silver prices. No personal data is sent.</li>
+      <li><strong>Overpass API (OpenStreetMap)</strong> — The mosque finder uses location coordinates to find nearby mosques.</li>
+    </ul>
+
+    <h3>Device Permissions</h3>
+    <ul>
+      <li><strong>Camera</strong> — Used only for barcode scanning (halal product analysis). Images are processed locally and never transmitted.</li>
+      <li><strong>Microphone</strong> — Used only for voice conversation (speech-to-text). Audio is processed by the device's speech recognition engine.</li>
+      <li><strong>Location</strong> — Used only for prayer time calculation and mosque finding.</li>
+      <li><strong>Notifications</strong> — Used only for prayer time reminders and daily guidance notifications.</li>
+    </ul>
+
+    <h3>Analytics and Tracking</h3>
+    <p>This app contains <strong>zero</strong> analytics SDKs, tracking pixels, or telemetry. We do not track your usage, behavior, or interactions.</p>
+
+    <h3>Data Deletion</h3>
+    <p>All data can be deleted by clearing app data in your device settings, uninstalling the app, or on web by clearing browser storage.</p>
+
+    <h3>Children's Privacy</h3>
+    <p>The app includes a "Kids Mode" that simplifies content. The app does not knowingly collect any data from children.</p>
+
+    <h3>Contact</h3>
+    <p>For privacy questions, please contact us at <a href="mailto:akh.app.contact@gmail.com">akh.app.contact@gmail.com</a>.</p>
+  </div>
+
+  <div id="terms" class="section">
+    <h2>Terms of Service</h2>
+    <p class="updated">Last updated: March 14, 2026</p>
+
+    <h3>Acceptance of Terms</h3>
+    <p>By downloading, installing, or using Akh ("the App"), you agree to these Terms of Service. If you do not agree, do not use the App.</p>
+
+    <h3>Description of Service</h3>
+    <p>The App is a free Islamic learning platform that provides access to Qur'anic text, hadith collections, tafsir, seerah, scholarly opinions, and related Islamic educational content. The App uses AI language models to generate conversational explanations based on retrieved sources.</p>
+
+    <h3>Not a Religious Authority</h3>
+    <p><strong>The App is NOT a fatwa service, mufti, or religious authority.</strong> It is an educational tool that presents information from Islamic sources. The App does not issue personal religious rulings, does not declare actions obligatory or forbidden for individual users, and presents scholarly positions without ranking them.</p>
+    <p><strong>For personal religious guidance, always consult a qualified scholar.</strong></p>
+
+    <h3>AI-Generated Content</h3>
+    <p>Responses generated by the AI assistant are based on retrieved sources. Despite multiple safety layers (FatwaGuard, content filter, source verification), AI-generated content may contain inaccuracies. Users should verify important information with primary sources and qualified scholars.</p>
+
+    <h3>Calculation Tools</h3>
+    <p>The inheritance calculator, zakat calculator, and prayer time calculations are educational demonstrations, not substitutes for consulting a qualified Islamic scholar.</p>
+
+    <h3>User Responsibilities</h3>
+    <ul>
+      <li>You are responsible for safeguarding your own API keys</li>
+      <li>You are responsible for any charges incurred on your API provider accounts</li>
+      <li>You agree not to use the App to generate harmful content or bypass safety filters</li>
+    </ul>
+
+    <h3>Intellectual Property</h3>
+    <p>The App and its source code are proprietary. All rights reserved. Qur'anic text is the word of Allah and is not subject to copyright. Hadith texts and scholarly opinions are attributed to their respective sources.</p>
+
+    <h3>Limitation of Liability</h3>
+    <p>THE APP IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND. The developers are not liable for any damages arising from use of the App, the accuracy of AI-generated content, or any religious decisions made based on App content.</p>
+
+    <h3>Contact</h3>
+    <p>For questions about these Terms, please contact us at <a href="mailto:akh.app.contact@gmail.com">akh.app.contact@gmail.com</a>.</p>
+  </div>
+</div>
+
+<script>
+function show(id) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.nav a').forEach(a => a.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  document.querySelector('.nav a[href="#' + id + '"]').classList.add('active');
+}
+if (location.hash === '#terms') show('terms');
+</script>
+</body>
+</html>
